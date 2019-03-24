@@ -1,1 +1,1 @@
-Welcome to the proyecto-videojuego-team-ruby wiki!
+Wiki oficial de nuestro proyecto: RUBY
