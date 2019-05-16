@@ -15,7 +15,7 @@ Con la ayuda de tus plantas mágicas, prepárate y explora la mazmorra, combate 
  
 **Categoría**: RPG comparable a la saga _**POKEMON**_, el combate está basado en un sistema de turnos, caracterizado por el empleo de ataques de uso limitado (PP) en forma de plantas, la mayor diferencia es que el número de usos está determinado por la cantidad de plantas que posee el jugador en el inventario. Tiene ciertos rasgos del género de los juegos de mazmorras, como diferentes pisos con layouts "aleatorios"
 
-**Mecánica**: el jugador planta y hace crecer sus plantas, en la mazmorra las emplea para atacar a sus enemigos, aprovechando sus propiedades elementales; por ejemplo: una flor roja permite hacer un ataque de fuego. En la mazmorra obtiene distintos tesoros, que emplea para mejorar a su personaje.
+**Mecánica**: el jugador cultiva y hace crecer sus plantas, en la mazmorra las emplea para atacar a sus enemigos, aprovechando sus propiedades elementales; por ejemplo: una flor roja permite hacer un ataque de fuego. En la mazmorra obtiene distintos tesoros, que emplea para mejorar a su personaje.
 
 **Tecnología**:
 
@@ -90,7 +90,7 @@ Al pulsar la tecla **(I)** se abre el inventario de _Ruby_, en el que se encuent
 
 [IMAGEN INTERFAZ COMERCIO]
 
-¡Las semillas se agotarán, las plantas se marchitarán, pero siempre nos quedará el oro! En el comerciante podemos comprar con oro semillas y objetos que nos ayudarán en la aventura; además, si tienes objetos de los que te quieres deshacer, siempre puedes dárselos al comerciante a cambio del vil metál.
+¡Las semillas se agotarán, las plantas se marchitarán, pero siempre nos quedará el oro! La abuela vende semillas y objetos que nos ayudarán en la aventura; además, si tienes objetos de los que te quieres deshacer, siempre puedes dárselos a cambio del vil metál.
 
 ### **Mazmorra**
 
@@ -115,3 +115,31 @@ Al pulsar la tecla **(I)** se abre el inventario de _Ruby_, en el que se encuent
 [IMAGEN SISTEMA DE PISOS]
 
 La mazmorra se compone de distintos niveles repletos de enemigos con los que combatir; para avanzar al siguiente nivel debes encontrar las escaleras, que se encuentran en alguna parte del piso. ¡En el ultimo piso te espera el jefe final de la mazmorra, así que prepárate bien!
+
+***
+
+## **Personajes**
+
+### **Ruby**
+
+[IMAGEN RUBY]
+
+Ruby es una chica de 12 años que está pasando el verano en caso de su abuela junto a ella y a su gato Manchas/Cachirulo. Sin embargo, el verano es largo y se aburre, por lo que se propone averiguar a donde se va el gato cada día, ya que desaparece sin dejar rastro. Procura echarle una mano en la granja a su abuela, pero es un poco atolondrada y prefiere aventurarse en el bosque. Ha descubierto este verano que dentro del bosque las flores que lleva le permiten hacer hechizos, por lo no puede resistirse a explorar, combatir y dominar sus artes mágicas.
+
+### **Abuela**
+
+[IMAGEN ABUELA]
+
+Se trata de la abuela de Ruby, adora a su nieta y a su gato Manchas, y aunque parece tener mucho genio, tiene más paciencia que una santa. Ha enseñado a Ruby a plantar en un vano intento de que le eche una mano y de que deje de ir al bosque. Sus consejos son muy sabios y no dudará en echarte una mano dándote semillas o vendiéndote y comprándote objetos (la granja no se mantiene sola).
+
+### **Manchas**
+
+[IMAGEN GATO]
+
+El gato de la abuela, es bastante activo y juguetón, pero también orgulloso. Adora las comidas que le prepara la abuela (y a ella también, claro) y dice soportar poco la constante atención de Ruby, pero en el fondo le encanta. Cada día se escapa al bosque, pero nadie sabe el motivo.
+
+### **Gran Guardián, Protector de uno de los siete Bosques de Piedra, Artífice de la Magia Herbácea, Caballero de la Hiedra (o BOSS)** 
+
+[IMAGEN BOSS]
+
+Es el jefe final de la mazmorra, le encanta presumir de su título tan largo, pero la gente siempre lo interrumpe o lo llama BOSS, dos cosas que siempre lo han enfurecido y lo han llevado a vivir recluido en el bosque. Sus poderosos ataques lo hacen valedor del título que ostenta pero que, como nunca se lo han dejado decir, nadie conoce.   
